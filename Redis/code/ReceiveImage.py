@@ -1,7 +1,7 @@
 import redis        # pip install redis
 import io;
 
-ip=""
+ip="" # removed hardcoded IP, see demo of it working
 r = redis.Redis(host=ip, port=6379, db=0,password='sofe4630u')
 
 value=r.get('OntarioTech');
